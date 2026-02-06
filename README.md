@@ -20,3 +20,33 @@ This project is designed as a **general homepage layout** and does not include a
 
 ## 📂 Project Structure
 
+## 📌 Features
+
+- Clean and modern layout
+- Dark theme design
+- Services section with four service cards:
+  - Web Development
+  - Digital Marketing
+  - Software Development
+  - Graphic Design
+- Responsive-friendly structure (basic)
+
+## 🚀 How to Run the Project
+
+1. Download or clone the repository
+2. Open the project folder in **Visual Studio Code**
+3. Open `index.html` in any modern web browser
+
+## 📧 Contact
+
+For any queries, feel free to reach out:
+
+**Email:** shoaib7140a@gmail.com
+
+## 👨‍💻 Developer
+
+Developed by **Muhammad Shoaib**
+
+---
+
+© 2026 Your Company. All rights reserved.
